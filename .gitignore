@@ -1,7 +1,5 @@
 node_modules/
 .npm-cache/
-data/private/
-data/notes.json
-build-show/
+data/private/keys.env
 optix7cache.db
 .dsh-created-plugins/
