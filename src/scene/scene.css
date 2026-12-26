@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #070b22; }
+canvas { display: block; width: 100vw; height: 100vh; }
+#stub { position: fixed; left: 14px; top: 12px; padding: 6px 12px; border-radius: 10px; opacity: .75;
+  background: #0a1030b8; color: #fff3d6; font: 600 14px/1.3 Nunito, sans-serif; white-space: pre-line; }
+#counter, #caption { position: fixed; left: 0; right: 0; text-align: center; color: #fff3d6; font-family: Nunito, sans-serif; font-weight: 600;
+  pointer-events: none; opacity: 0; text-shadow: 0 0 28px #ffb45ecc, 0 0 70px #ff9d3f88, 0 2px 4px #0006; }
+#counter { top: 36vh; font-size: min(11vw, 170px); letter-spacing: .02em; line-height: 1; }
+#caption { bottom: 7vh; font-size: min(2.6vw, 40px); letter-spacing: .06em; transition: opacity .9s ease; }
+#stub:empty { display: none; }

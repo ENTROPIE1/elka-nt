@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070b22" />
+    <title>Ёлочка — как она растёт</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Процедурная ёлка"></canvas>
+    <div id="debug" aria-label="Отладка роста">
+      <label class="debug__label" for="growth">Рост</label>
+      <input id="growth" class="debug__range" type="range" min="0" max="100" step="0.1" value="3.5" />
+      <output id="growthOut" class="debug__value" for="growth">3,5%</output>
+      <button id="autoBtn" class="debug__btn" type="button">Пауза</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
